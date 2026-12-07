@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /php/
+Sitemap: https://www.auto-ecole-poste.fr/sitemap.xml

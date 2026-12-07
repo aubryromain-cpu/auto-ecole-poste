@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr" data-density="compact"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pré-inscription en ligne | Auto Moto École de la Poste</title>
+<meta name="description" content="Préparez votre dossier d'inscription : choisissez votre formation et vérifiez les documents à fournir. Tout dossier incomplet est refusé.">
+<link rel="canonical" href="https://www.auto-ecole-poste.fr/inscription.html">
+
+<meta property="og:type" content="website"><meta property="og:locale" content="fr_FR"><meta property="og:site_name" content="Auto Moto École de la Poste">
+<meta property="og:title" content="Pré-inscription en ligne | Auto Moto École de la Poste"><meta property="og:description" content="Préparez votre dossier d'inscription : choisissez votre formation et vérifiez les documents à fournir. Tout dossier incomplet est refusé."><meta property="og:url" content="https://www.auto-ecole-poste.fr/inscription.html"><meta property="og:image" content="https://www.auto-ecole-poste.fr/img/og.jpg">
+<meta name="theme-color" content="#0b0d0b"><link rel="icon" href="img/favicon.png">
+<link rel="preload" href="fonts/unbounded.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/boot.js"></script>
+
+</head><body>
+<a class="sr skip" href="#main">Aller au contenu</a>
+<div id="alert" role="status"><span></span><button aria-label="Fermer l'annonce">×</button></div>
+<header class="top"><div class="bar">
+<a class="logo" href="index.html" aria-label="Auto Moto École de la Poste, accueil"><img src="img/logo-blanc.webp" width="166" height="40" alt="Auto Moto École de la Poste"></a>
+<nav class="nav" aria-label="Navigation principale"><a href="index.html#quel-permis">Quel permis ?</a><a href="permis-auto.html">Auto</a><a href="deux-roues.html">2 roues</a><a href="remorque.html">Remorque</a><a href="code.html">Code</a><a href="tarifs.html">Tarifs</a><a href="index.html#contact">Contact</a></nav>
+<div class="tools"><button class="dens" id="dens" aria-label="Changer la taille d'affichage" title="Affichage compact (cliquer pour large)">Aa</button><a class="btn sm" href="tel:0467746734"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>04 67 74 67 34</a>
+<details class="menu"><summary aria-label="Menu"><svg class="ico" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><nav aria-label="Menu mobile"><a href="index.html#quel-permis">Quel permis ?</a><a href="permis-auto.html">Auto</a><a href="deux-roues.html">2 roues</a><a href="remorque.html">Remorque</a><a href="code.html">Code</a><a href="tarifs.html">Tarifs</a><a href="index.html#contact">Contact</a><a href="inscription.html">Pré-inscription</a></nav></details></div>
+</div></header>
+<main id="main"><section class="phero"><div class="wrap"><div><p class="crumb"><a href="index.html">Accueil</a> / Pré-inscription</p><h1>Ma <em>pré-inscription</em></h1><p class="lead">Choisissez votre formation, préparez vos pièces avec la checklist, et envoyez votre demande. Le bureau vous recontacte pour finaliser le dossier. Tout dossier incomplet est refusé.</p></div></div></section>
+<section class="sec" style="padding-top:2.4rem"><div class="wrap">
+<ol class="steps" id="bars" style="padding:0"><li class="on">1. Formation</li><li>2. Vos informations</li><li>3. Vos documents</li><li>4. Envoi</li></ol>
+<form class="ins" id="ins" novalidate>
+<div class="step on"><div class="fl"><label for="if">Quelle formation vous intéresse ?</label><select id="if" required></select></div><div class="nv"><span></span><button class="btn" type="button" data-next>Continuer</button></div></div>
+<div class="step"><div class="row" style="display:grid;grid-template-columns:1fr 1fr;gap:1rem"><div class="fl"><label for="ip">Prénom</label><input id="ip" name="prenom" autocomplete="given-name" maxlength="80" required></div><div class="fl"><label for="in">Nom</label><input id="in" name="nom" autocomplete="family-name" maxlength="120" required></div></div>
+<div class="row" style="display:grid;grid-template-columns:1fr 1fr;gap:1rem"><div class="fl"><label for="dn">Date de naissance</label><input id="dn" name="naissance" type="date" min="1900-01-01" required></div><div class="fl"><label for="it">Téléphone</label><input id="it" name="tel" type="tel" autocomplete="tel" maxlength="40" required></div></div>
+<div class="fl"><label for="ie">Email</label><input id="ie" name="email" type="email" autocomplete="email" maxlength="200" required></div>
+<div class="nv"><button class="btn ghost" type="button" data-prev>Retour</button><button class="btn" type="button" data-next>Continuer</button></div></div>
+<div class="step"><p class="notice" style="margin-top:0">Cochez les pièces que vous avez déjà rassemblées. La liste s'adapte à votre formation et à votre âge. <b>Tout dossier incomplet sera refusé.</b></p><ul class="docs" id="docs"></ul><p id="dc" style="font-weight:700"></p>
+<div class="nv"><button class="btn ghost" type="button" data-prev>Retour</button><button class="btn" type="button" data-next>Continuer</button></div></div>
+<div class="step"><div class="recap" id="recap"></div>
+<div class="hp" aria-hidden="true"><label>Ne pas remplir <input name="website" tabindex="-1" autocomplete="off"></label></div>
+<label class="chk" style="font-size:.88rem;font-weight:500;align-items:flex-start"><input type="checkbox" name="consentement" required><span>J'accepte que ces informations soient utilisées pour traiter ma demande d'inscription (<a href="confidentialite.html">politique de confidentialité</a>).</span></label>
+<p class="msg" id="insmsg" role="status"></p>
+<div class="nv"><button class="btn ghost" type="button" data-prev>Retour</button><button class="btn" type="submit">Envoyer ma demande</button></div></div>
+</form>
+<p class="notice rv" style="max-width:46rem">Vous préférez le document officiel ? <a href="https://www.auto-ecole-poste.fr/wp-content/uploads/2021/09/DOC-A-FOURNIR-v3.pdf" style="font-weight:700">Documents à fournir (PDF)</a>.</p>
+</div></section></main>
+<footer class="ft ft2"><div class="wrap ftg">
+<div><img src="img/logo-ecole.webp" width="166" height="40" alt="Auto Moto École de la Poste" loading="lazy"><p>Entreprise familiale créée il y a 30 ans.<br>12 bis rue Montmorency, 34200 Sète<br><a href="tel:0467746734">04 67 74 67 34</a> · <a href="mailto:aeposte@gmail.com">aeposte@gmail.com</a></p></div>
+<div><b>Formations</b><ul><li><a href="permis-auto.html">Auto</a></li><li><a href="deux-roues.html">2 roues</a></li><li><a href="remorque.html">Remorque</a></li><li><a href="code.html">Code</a></li><li><a href="tarifs.html">Tarifs</a></li></ul></div>
+<div><b>L'école</b><ul><li><a href="inscription.html">Pré-inscription</a></li><li><a href="qualite.html">Qualité et transparence</a></li><li><a href="https://www.facebook.com/automotoecoledelaposte">Facebook</a></li><li><a href="https://www.auto-ecole-poste.fr/mentions-legales/">Mentions légales</a></li><li><a href="confidentialite.html">Confidentialité</a></li></ul></div>
+</div></footer>
+<div class="mbar"><a class="btn" href="tel:0467746734"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Appeler</a><a class="btn ghost" href="index.html#contact">Écrire</a></div>
+<script src="data/horaires.js" defer></script><script src="data/tarifs.js" defer></script><script src="js/app.js" defer></script>
+</body></html>
