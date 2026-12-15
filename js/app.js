@@ -70,16 +70,16 @@ if(res&&T.f){
       else{out=a22.checked?["a"]:["a2"];if(b2.checked)out.push("f125");if(!a22.checked)note="Le permis A2 est obligatoire avant le permis A (gros cube) : il faut ensuite 2 ans de A2 et une formation de 7 h."}
     }
     else if(v==="car"){
-      if(a<15)note="La conduite accompagnée est possible dès 15 ans. D'ici là, vous pouvez déjà commencer par le code (dès 10 €).";
+      if(a<15)note="La conduite accompagnée est possible dès 15 ans. D'ici là, vous pouvez déjà commencer par le code (dès 15 €).";
       else if(a<17)out=["aac"];
       else if(a<17.5)out=["aac"];
       else if(a<18)out=["b","aac"];
-      else out=["b","auto","sup"];
+      else out=["b","auto","aac_auto"];
       if(a>=17.5&&a<18)note="Le permis B est accessible dès 17 ans et demi.";
       if(a>=17&&a<17.5)note="Le permis B s'ouvre à 17 ans et demi. La conduite accompagnée permet de passer l'examen dès 17 ans.";
-      if(a>=18)note="La conduite supervisée est proposée sur accord du moniteur, une fois le code en poche, pour acquérir plus d'expérience.";
+      if(a>=18)note="Pas encore le code ? Les formules avec code comprennent le code en salle pendant 6 mois.";
     }
-    else{out=["b96","be"];note="Pour tracter une remorque, il faut déjà avoir le permis B. Le choix entre B96 et BE dépend du poids total véhicule + remorque."}
+    else{out=["b96","b96duo","be"];note="Pour tracter une remorque, il faut déjà avoir le permis B. Le choix entre B96 et BE dépend du poids total véhicule + remorque."}
     res.innerHTML=out.filter(function(k){return own(LF,k)}).map(function(k){var o=LF[k];return '<a href="'+esc(okPage(o.page))+'"><h3>'+esc(o.nom)+'</h3><span class="pr">'+esc(o.pxt)+'<svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><p>'+esc(o.court)+'</p></a>'}).join("")+(note?'<p class="note">'+esc(note)+'</p>':"");
     var m=$("#mot"),car=$("#carq");if(m)m.hidden=v!=="moto";if(car)car.hidden=false;
   };
@@ -155,7 +155,9 @@ if(ins&&T.f){
       l.push(["Justificatif de domicile de moins de 3 mois (facture EDF, eau ou impôts)"]);
       l.push(["Attestation d'hébergement si le justificatif n'est pas au nom du candidat, avec la carte d'identité de l'hébergeur et le livret de famille"]);
       l.push(["Photocopie recto/verso de tous les autres permis existants (AM, 125…)","Si vous en avez."]);
-      if(f==="am"&&b&&b>="1988-01-01")l.push(["ASSR 1 ou 2","Obligatoire pour les personnes nées après le 1er janvier 1988."]);
+      if(b&&b>="1988-01-01")l.push(["ASSR 2 (obtenue en classe de 3e)","Obligatoire pour les personnes nées après le 1er janvier 1988."]);
+      l.push(["2 timbres d'affranchissement lettre verte"]);
+      if(T.f[f]&&T.f[f].sc){l.push(["AIPC : dossier d'inscription","À obtenir sur l'ANTS, auprès d'une ancienne auto-école ou sur le site Démarches simplifiées."],["Pièce d'identité recto/verso"],["Résultat d'obtention du code"])}
     }
     docs=l;docsList.innerHTML=l.map(function(x,i){return '<li><label><input type="checkbox" data-d="'+i+'"><span>'+esc(x[0])+(x[1]?"<small>"+esc(x[1])+"</small>":"")+"</span></label></li>"}).join("");
     $$("input",docsList).forEach(function(c){c.addEventListener("change",function(){c.closest("li").classList.toggle("ok",c.checked);var k=$$("input:checked",docsList).length;$("#dc").textContent=k+" / "+docs.length+" pièces prêtes"})});$("#dc").textContent="0 / "+l.length+" pièces prêtes"}

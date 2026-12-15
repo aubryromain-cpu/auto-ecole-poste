@@ -235,3 +235,5 @@ form.f{display:grid;gap:1rem}.f .row{display:grid;grid-template-columns:1fr 1fr;
 .notice{border-radius:1rem;padding:1rem 1.2rem;background:rgba(79,194,62,.12);border:1px solid rgba(79,194,62,.4);margin-top:1.6rem;font-size:.95rem}
 .light .notice{background:#e4f2e0;border-color:#b6d9ae}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important}.rv{opacity:1;transform:none}.hero h1 .l>span{transform:none}.hero .lead,.hero .cta{opacity:1}.hz{height:auto}.stk{position:static;height:auto;padding:3rem 0}.trk{flex-wrap:wrap;width:auto;padding:0 1.4rem}}
+
+.vgal{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:.8rem}.vgal img{width:100%;height:150px;object-fit:cover;border-radius:.9rem}@media(max-width:600px){.vgal img{height:110px}}
